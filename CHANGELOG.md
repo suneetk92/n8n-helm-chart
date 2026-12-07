@@ -6,6 +6,12 @@ accompanied by upgrade steps in the chart README's "Upgrading" section.
 
 <!-- next-release --><!-- chart-version.yml inserts each release directly below this marker. Do not remove or reword it: the workflow fails if it is missing. -->
 
+## 5.4.4
+
+### Changed
+
+- n8n `3.5.3` -> `3.5.4` (`appVersion`, the tag for both `n8nio/n8n` and `n8nio/runners`).
+
 ## 5.4.3
 
 ### Changed
