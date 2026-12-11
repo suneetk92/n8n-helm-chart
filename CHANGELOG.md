@@ -6,6 +6,13 @@ accompanied by upgrade steps in the chart README's "Upgrading" section.
 
 <!-- next-release --><!-- chart-version.yml inserts each release directly below this marker. Do not remove or reword it: the workflow fails if it is missing. -->
 
+## 5.5.2
+
+### Changed
+
+- n8n `3.6.1` -> `3.6.2` (`appVersion`, the tag for both `n8nio/n8n` and `n8nio/runners`).
+- Sandbox service `1.18.1` -> `1.19.0` (all three `n8n-sandbox-service-*` images).
+
 ## 5.5.1
 
 ### Changed
