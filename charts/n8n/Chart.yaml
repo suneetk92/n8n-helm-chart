@@ -19,7 +19,7 @@ version: 5.6.2
 # incremented each time you make changes to the application. Versions are not expected to
 # follow Semantic Versioning. They should reflect the version the application is using.
 # It is recommended to use it with quotes.
-appVersion: "3.7.4"
+appVersion: "3.8.0"
 kubeVersion: ">=1.23.0-0"
 home: https://n8n.io
 maintainers:
